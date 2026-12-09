@@ -96,8 +96,8 @@ Email: yamamoto.s.takahiro---at mark---resceu.s.u-tokyo.ac.jp
 ## Recent
 
 1. *"Deep Learning Recognition of Gravitational Waves from Three-Dimensional Core-Collapse Supernova Simulations: Fourier and Hilbert-Huang Representations"*,  
-    Yusuke Sakai, **Takahiro S. Yamamoto**, Christopher Alléné, Kazuki Sakai, Ken-ichi Oohara, Yoshikazu Terada, Marco Meyer-Conde, Hirotaka Takahashi
-   [arXiv: 2611.36152](https:://arxiv.org/abs/2611.36152){:target="_blank"}  
+    Yusuke Sakai, **Takahiro S. Yamamoto**, Christopher Alléné, Kazuki Sakai, Ken-ichi Oohara, Yoshikazu Terada, Marco Meyer-Conde, Hirotaka Takahashi  
+   [arXiv: 2611.36152](https://arxiv.org/abs/2611.36152){:target="_blank"}  
 
 
 ## Reviewed
