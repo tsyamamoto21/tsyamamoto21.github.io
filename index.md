@@ -92,6 +92,14 @@ Email: yamamoto.s.takahiro---at mark---resceu.s.u-tokyo.ac.jp
 [arXiv](https://arxiv.org/search/?query=Yamamoto%2C+Takahiro+S&searchtype=author&abstracts=show&order=-announced_date_first&size=50){:target="_blank"}  
 [INSPIRE HEP](https://inspirehep.net/literature?sort=mostrecent&size=25&page=1&q=a%20Takahiro.S.Yamamoto.1&author_count=10%20authors%20or%20fewer&ui-citation-summary=true&ui-exclude-self-citations=true){:target="_blank"}
 
+
+## Recent
+
+1. *"Deep Learning Recognition of Gravitational Waves from Three-Dimensional Core-Collapse Supernova Simulations: Fourier and Hilbert-Huang Representations"*,  
+    Yusuke Sakai, **Takahiro S. Yamamoto**, Christopher Alléné, Kazuki Sakai, Ken-ichi Oohara, Yoshikazu Terada, Marco Meyer-Conde, Hirotaka Takahashi
+   [arXiv: 2611.36152](https:://arxiv.org/abs/2611.36152){:target="_blank"}  
+
+
 ## Reviewed
 
 1. *"Assessing astrophysical foreground subtraction in DECIGO using compact binary populations inferred from the first part of the LIGO-Virgo-KAGRA's fourth observation run"*,  
