@@ -322,6 +322,17 @@ Email: yamamoto.s.takahiro---at mark---resceu.s.u-tokyo.ac.jp
 
 ---
 
+# 研究会開催など (organizing workshops etc)
+
+- [EMRI&Self-force研究会](https://sites.google.com/g.ecc.u-tokyo.ac.jp/emri-self-force-2027)  
+  LOC, contact person  
+- [RESCEU Autumn School](https://sites.google.com/g.ecc.u-tokyo.ac.jp/resceu-autumn-school-2026)  
+  LOC, contact person  
+- [From Quarks to Neutron Stars: Insights from kHz gravitational waves](https://indico2.riken.jp/event/5141/)  
+  LOC  
+
+---
+
 # 講演
 
 - KagaQ 月夜サイエンス第62夜「重力波観測と深層学習を用いたデータ解析」[link](https://peatix.com/event/3653150?lang=ja-jp)
