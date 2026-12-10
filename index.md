@@ -24,6 +24,7 @@ Email: yamamoto.s.takahiro---at mark---resceu.s.u-tokyo.ac.jp
   - [Oral (international)](#oral-international)
   - [口頭発表（国内）](#口頭発表国内)
 - [科研費等獲得実績](#科研費等獲得実績)
+- [Organization of workshops](#研究会開催など (organizing workshops etc))
 
 ----
 # CV
